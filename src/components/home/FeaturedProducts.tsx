@@ -31,7 +31,7 @@ export function FeaturedProducts() {
         <div className="flex items-end justify-between mb-12">
           <div>
             <h2 className="text-3xl font-bold text-glow-charcoal">Trending Now</h2>
-            <p className="text-glow-muted mt-2">Our best-selling skincare tools & products</p>
+            <p className="text-glow-muted mt-2">Our most popular looksmaxxing &amp; healthmaxxing products</p>
           </div>
           <Link href="/products" className="hidden sm:block">
             <Button variant="ghost">
